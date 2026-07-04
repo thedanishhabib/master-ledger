@@ -1,0 +1,25 @@
+{
+  "name": "image-optimizer-v1",
+  "version": "1.0.0",
+  "description": "Desktop Image Optimizer",
+  "main": "./src/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview"
+  },
+  "dependencies": {
+    "electron-log": "^5.4.4",
+    "html-docx-js": "^0.3.1",
+    "piscina": "^5.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "sharp": "^0.35.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "electron": "^25.0.0",
+    "electron-vite": "^1.0.27",
+    "vite": "^4.4.0"
+  }
+}
